@@ -1,0 +1,20 @@
+{
+  "name": "headphone-pc",
+  "productName": "HeadPhone",
+  "version": "1.0.0",
+  "description": "HeadPhone + CVNT desktop suite: streaming player, CVNT approval dashboard, and artist distribution studio.",
+  "main": "main.js",
+  "author": "HeadPhone x CVNT",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack:headphone": "electron-packager . HeadPhone --platform=win32 --arch=x64 --out=dist/head-phone-windows-exe --overwrite --ignore=\"^/dist\" --win32metadata.CompanyName=CVNT --win32metadata.ProductName=HeadPhone --win32metadata.FileDescription=HeadPhone",
+    "pack:admin": "electron-packager . HeadPhone-Admin --platform=win32 --arch=x64 --out=dist/head-phone-admin-windows-exe --overwrite --ignore=\"^/dist\" --win32metadata.CompanyName=CVNT --win32metadata.ProductName=HeadPhone-Admin --win32metadata.FileDescription=HeadPhone Admin",
+    "pack:cvnt": "electron-packager . CVNT --platform=win32 --arch=x64 --out=dist/cvnt-windows-exe --overwrite --ignore=\"^/dist\" --win32metadata.CompanyName=CVNT --win32metadata.ProductName=CVNT --win32metadata.FileDescription=CVNT",
+    "pack:all": "npm run pack:headphone && npm run pack:admin && npm run pack:cvnt"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-packager": "17.1.2"
+  }
+}

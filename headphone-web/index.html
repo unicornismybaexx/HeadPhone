@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <title>HeadPhone</title>
+  <meta name="theme-color" content="#07070d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="HeadPhone" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div>
+        <h1>HeadPhone</h1>
+        <p class="kicker">Powered by CVNT</p>
+      </div>
+      <a class="studio-link" href="https://cvnt.example" id="studioLink" hidden>CVNT Studio</a>
+    </header>
+    <main id="view" class="view"></main>
+    <div id="mini" class="mini" hidden></div>
+    <nav class="tabbar" id="tabbar">
+      <button data-tab="home" class="tab active">Home</button>
+      <button data-tab="search" class="tab">Search</button>
+      <button data-tab="library" class="tab">Library</button>
+    </nav>
+  </div>
+  <div id="nowPlaying" class="sheet-backdrop" hidden>
+    <div class="sheet" id="sheet"></div>
+  </div>
+  <audio id="audio" preload="metadata"></audio>
+  <script src="config.js"></script>
+  <script src="supabase.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

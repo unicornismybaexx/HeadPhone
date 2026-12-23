@@ -1,0 +1,20 @@
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+keystore.properties
+*.jks
+
+# PC desktop
+pc-desktop/node_modules/
+pc-desktop/dist/
+pc-desktop/out/
+npm-debug.log*
+
+# Generated
+*.apk
+*.aab
+*.exe
